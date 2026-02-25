@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import AuthService from "../services/AuthService";
 
-const API_ORIGIN = "https://localhost:7029";
+const API_ORIGIN = (import.meta.env.VITE_API_ORIGIN || "https://imgai.runasp.net").replace(/\/$/, "");
 
 const AuthContext = createContext();
 

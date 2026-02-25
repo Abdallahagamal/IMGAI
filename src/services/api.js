@@ -1,7 +1,9 @@
 import axios from "axios";
 
+const API_ORIGIN = (import.meta.env.VITE_API_ORIGIN || "https://imgai.runasp.net").replace(/\/$/, "");
+
 const api = axios.create({
-  baseURL: "https://localhost:7029/api",
+  baseURL: `${API_ORIGIN}/api`,
 });
 
 // 👇 Auto attach JWT token to every request
@@ -22,7 +24,7 @@ api.interceptors.response.use(
       if (refreshToken) {
         try {
           const res = await axios.post(
-            "https://localhost:7029/api/google/refresh-token",
+            `${API_ORIGIN}/api/google/refresh-token`,
             { refreshToken }
           );
           localStorage.setItem("googleAccessToken", res.data.accessToken);
