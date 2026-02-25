@@ -1,0 +1,91 @@
+/* choose one of the following */
+
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+.font-segoe {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+@font-face {
+    font-family: "Akira Expanded";
+    src: url("./fonts/Akira Expanded Demo.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akira Expanded";
+    src: url("./fonts/Akira Expanded Bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Akira Expanded Outline";
+    src: url("./fonts/Akira Expanded Outline.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+.font-raleway-light {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+html,
+body,
+#root {
+  min-height: 100%;
+  background: #F5F8FF;
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-style: normal;
+}
+.font-raleway {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-raleway-bold {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.font-akira {
+    font-family: "Akira Expanded", sans-serif;
+    font-weight: 400;
+}
+
+.font-akira-bold {
+    font-family: "Akira Expanded", sans-serif;
+    font-weight: 700;
+}
+
+.font-akira-outline {
+    font-family: "Akira Expanded Outline", sans-serif;
+}
+
+/* MINIMAL THEME
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import "flowbite/src/themes/minimal";
+*/
+
+/* ENTERPRISE THEME
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import "flowbite/src/themes/enterprise";
+*/
+
+/* PLAYFUL THEME
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+@import "flowbite/src/themes/playful";
+*/
+
+/* MONO THEME
+@import "flowbite/src/themes/mono";
+*/
